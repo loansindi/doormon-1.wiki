@@ -6,7 +6,7 @@
     sudo gpasswd -a doormon audio
 
 ## Service Changes
-change the ExecStart line in doormon.service to be `/srv/doormon/venv/bin/python /srv/doormon/doormon.py`
+change the ExecStart line in doormon.service to be `ExecStart=/srv/doormon/venv/bin/python /srv/doormon/doormon.py`
 
 
 
